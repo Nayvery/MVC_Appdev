@@ -1,11 +1,19 @@
-﻿@{
+﻿@page
+@model WebApplication1.Views.Home.ProfileModel
+@{
 }
+
 <div class="text-center">
 <h1>Profile</h1>
 </div>
 
 <div class="profCont">
 <img src="https://avatars.githubusercontent.com/u/289182299?v=4" alt="Constantin Mark N. Umali" class="rounded-circle mx-auto d-block" style="width: 200px; height: 200px; object-fit: cover; ">
+<div class="profile_JR">
+	<img src="https://avatars.githubusercontent.com/u/287118125?v=4" alt="John Rafael E. Domugho" class="rounded-circle mx-auto d-block" style="width: 200px; height: 200px; object-fit: cover;">
+	<div class="Profile">
+		<h3>John Rafael E. Domugho</h3>
+	</div>
 
 
 
@@ -21,6 +29,8 @@
 I am a happy and friendly person and I am hoping to get along with everyone!
 </p>
 
+		<p>Github profile: <a href="https://github.com/JR-Smokey">Link</a></p>
+		<p>A 2nd-year BSCS Student studying at Polytechnic University Of The Philippines</p>
 </div>
 
 </div>
@@ -30,23 +40,32 @@ I am a happy and friendly person and I am hoping to get along with everyone!
 	<style>
 
 	.profCont {
+	.profile_JR {
 		display: flex;
 		flex-direction: row;
 		justify-content: flex-start;
         align-items: flex-start;
+		flex-direction: column;
+		justify-content: center;
+		align-items: center;
 		margin-inline: auto;
 		margin-right: auto;
 		margin-top: 30px;
 		border: 1px solid #000000;
 		padding: 20px;
 		width: 1000px;
+		width: 300px;
 		border-radius: 10px;
 		box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 		background-color: skyblue;
 	}
+			.Profile {
+				text-align: center !important;
+			}
 
 			.profile-text {
 				text-align: left !important;
 				padding: 20px;
+				text-align: center !important;
 			}
 	</style>
